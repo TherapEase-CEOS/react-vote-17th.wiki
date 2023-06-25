@@ -37,3 +37,12 @@ e.g. [OAuth2] 로그인 화면 UI 개발
   e.g. feat: 로그인 화면 UI 개발
   (이슈 title 양식과 내용은 동일하지만, 위의 양식 준수)
 ![image](https://github.com/TherapEase-CEOS/react-vote-17th/assets/65700066/10d1e368-cf18-4ba5-ba52-ceb6075e367b)
+
+
+# 코드리뷰
+
+P1: 꼭 반영해 주세요 (Request changes)
+P2: 적극적으로 고려해 주세요 (Request changes)
+P3: 웬만하면 반영해 주세요 (Comment)
+P4: 반영해도 좋고 넘어가도 좋습니다 (Approve)
+P5: 그냥 사소한 의견입니다 (Approve)
